@@ -1,0 +1,33 @@
+{
+    "model": "XGBoost",
+    "experiment": "class_imbalance_weighted",
+    "split": "validation",
+    "threshold": 0.5,
+    "average_precision": 0.7451223172859038,
+    "precision": 0.7083333333333334,
+    "recall": 0.6666666666666666,
+    "f1": 0.6868686868686869,
+    "roc_auc": 0.9406081273088945,
+    "confusion_matrix": [
+        [
+            1435,
+            14
+        ],
+        [
+            17,
+            34
+        ]
+    ],
+    "true_negative": 1435,
+    "false_positive": 14,
+    "false_negative": 17,
+    "true_positive": 34,
+    "training_parameters": {
+        "n_estimators": 200,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "scale_pos_weight": 28.535864978902953,
+        "random_state": 42,
+        "tree_method": "hist"
+    }
+}

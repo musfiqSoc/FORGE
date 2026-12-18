@@ -1,0 +1,6 @@
+failure_mode,actual_positive_records,true_positive_detected,false_negative_missed,detection_rate,mode_positive_but_target_zero
+TWF,8,0,8,0.0,0
+HDF,12,11,1,0.9166666666666666,0
+PWF,15,13,2,0.8666666666666667,0
+OSF,17,17,0,1.0,0
+RNF,0,0,0,,3

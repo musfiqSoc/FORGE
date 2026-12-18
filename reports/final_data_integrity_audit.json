@@ -1,0 +1,36 @@
+{
+    "rows": 10000,
+    "columns": 14,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "duplicate_UDI": 0,
+    "duplicate_Product_ID": 0,
+    "target_distribution": {
+        "0": 9661,
+        "1": 339
+    },
+    "target_invalid_values": 0,
+    "failure_mode_invalid_values": {
+        "TWF": 0,
+        "HDF": 0,
+        "PWF": 0,
+        "OSF": 0,
+        "RNF": 0
+    },
+    "failure_mode_positive_but_target_zero": 18,
+    "target_failure_without_mode": 9,
+    "multiple_failure_modes": 24,
+    "invalid_numeric_values": {
+        "Air temperature [K]": 0,
+        "Process temperature [K]": 0,
+        "Rotational speed [rpm]": 0,
+        "Torque [Nm]": 0,
+        "Tool wear [min]": 0
+    },
+    "machine_type_values": {
+        "L": 6000,
+        "M": 2997,
+        "H": 1003
+    },
+    "unexpected_machine_types": 0
+}

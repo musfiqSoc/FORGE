@@ -1,0 +1,52 @@
+{
+    "monitoring_timestamp_utc": "2026-12-17T20:59:05.463240+00:00",
+    "reference_split": "train",
+    "reference_records": 7000,
+    "current_records": 200,
+    "drift_threshold": 0.2,
+    "overall_drift_detected": false,
+    "feature_results": [
+        {
+            "feature": "Air temperature [K]",
+            "feature_type": "numeric",
+            "drift_score": 0.037514314448784766,
+            "drift_detected": false,
+            "status": "no_significant_drift"
+        },
+        {
+            "feature": "Process temperature [K]",
+            "feature_type": "numeric",
+            "drift_score": 0.06903669333067235,
+            "drift_detected": false,
+            "status": "no_significant_drift"
+        },
+        {
+            "feature": "Rotational speed [rpm]",
+            "feature_type": "numeric",
+            "drift_score": 0.03163111455947108,
+            "drift_detected": false,
+            "status": "no_significant_drift"
+        },
+        {
+            "feature": "Torque [Nm]",
+            "feature_type": "numeric",
+            "drift_score": 0.04810538198013475,
+            "drift_detected": false,
+            "status": "no_significant_drift"
+        },
+        {
+            "feature": "Tool wear [min]",
+            "feature_type": "numeric",
+            "drift_score": 0.04728935912717788,
+            "drift_detected": false,
+            "status": "no_significant_drift"
+        },
+        {
+            "feature": "Type",
+            "feature_type": "categorical",
+            "drift_score": 0.003970865679697922,
+            "drift_detected": false,
+            "status": "no_significant_drift"
+        }
+    ]
+}

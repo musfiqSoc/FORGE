@@ -1,0 +1,9 @@
+Air temperature [K],Process temperature [K],Rotational speed [rpm],Torque [Nm],Tool wear [min],Type,Machine failure,TWF,HDF,PWF,OSF,RNF,failure_probability,predicted,error_type,probability_band
+301.0,310.6,1493,37.8,206,L,1,1,0,0,0,0,0.01,0,False Negative,0-1%
+299.2,310.7,1737,27.0,225,L,1,1,0,0,0,0,0.11,0,False Negative,10-20%
+297.8,308.9,1871,25.6,200,L,1,1,0,0,0,0,0.0,0,False Negative,0-1%
+297.1,308.5,1323,44.4,207,L,1,1,0,0,0,0,0.155,0,False Negative,10-20%
+296.9,307.8,1549,35.8,206,H,1,1,0,0,0,0,0.04,0,False Negative,1-5%
+303.9,313.2,1422,48.0,215,M,1,1,0,0,0,0,0.06,0,False Negative,5-10%
+299.6,310.7,1922,23.3,205,L,1,1,0,0,0,0,0.0,0,False Negative,0-1%
+298.8,308.9,1455,41.3,208,L,1,1,0,0,0,0,0.0,0,False Negative,0-1%

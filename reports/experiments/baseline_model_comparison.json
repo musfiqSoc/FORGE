@@ -1,0 +1,44 @@
+[
+    {
+        "model":"RandomForestClassifier",
+        "split":"validation",
+        "threshold":0.5,
+        "PR_AUC":0.7360427604,
+        "Precision":0.8387096774,
+        "Recall":0.5098039216,
+        "F1":0.6341463415,
+        "ROC_AUC":0.9170354132,
+        "TN":1444,
+        "FP":5,
+        "FN":25,
+        "TP":26
+    },
+    {
+        "model":"XGBoost",
+        "split":"validation",
+        "threshold":0.5,
+        "PR_AUC":0.7352512441,
+        "Precision":0.8529411765,
+        "Recall":0.568627451,
+        "F1":0.6823529412,
+        "ROC_AUC":0.940851703,
+        "TN":1444,
+        "FP":5,
+        "FN":22,
+        "TP":29
+    },
+    {
+        "model":"Logistic Regression",
+        "split":"validation",
+        "threshold":0.5,
+        "PR_AUC":0.3565343391,
+        "Precision":0.8,
+        "Recall":0.1568627451,
+        "F1":0.262295082,
+        "ROC_AUC":0.8427448274,
+        "TN":1447,
+        "FP":2,
+        "FN":43,
+        "TP":8
+    }
+]

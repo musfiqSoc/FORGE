@@ -1,0 +1,17 @@
+{
+    "model": "Random Forest",
+    "evaluation_split": "validation",
+    "threshold": 0.23,
+    "total_records": 1500,
+    "positive_records": 51,
+    "negative_records": 1449,
+    "brier_score": 0.015712916666666667,
+    "log_loss": 0.16810608567605448,
+    "roc_auc": 0.9170354131990961,
+    "average_precision": 0.7360427604359653,
+    "mean_predicted_probability": 0.03143666666666667,
+    "actual_failure_rate": 0.034,
+    "minimum_probability": 0.0,
+    "maximum_probability": 0.95,
+    "median_probability": 0.0
+}

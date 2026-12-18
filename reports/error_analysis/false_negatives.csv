@@ -1,0 +1,14 @@
+Air temperature [K],Process temperature [K],Rotational speed [rpm],Torque [Nm],Tool wear [min],Type,actual,predicted,failure_probability,error_type
+298.8,309.9,1439,45.2,40,H,1,0,0.0,False Negative
+301.0,310.6,1493,37.8,206,L,1,0,0.01,False Negative
+299.2,310.7,1737,27.0,225,L,1,0,0.11,False Negative
+297.8,308.9,1871,25.6,200,L,1,0,0.0,False Negative
+298.4,309.5,2153,15.3,98,L,1,0,0.005,False Negative
+297.1,308.5,1323,44.4,207,L,1,0,0.155,False Negative
+303.6,312.2,1371,54.6,112,H,1,0,0.14,False Negative
+296.9,307.8,1549,35.8,206,H,1,0,0.04,False Negative
+300.7,311.1,2478,13.4,170,L,1,0,0.075,False Negative
+303.9,313.2,1422,48.0,215,M,1,0,0.06,False Negative
+299.6,310.7,1922,23.3,205,L,1,0,0.0,False Negative
+300.6,310.7,1438,48.5,78,L,1,0,0.0,False Negative
+298.8,308.9,1455,41.3,208,L,1,0,0.0,False Negative

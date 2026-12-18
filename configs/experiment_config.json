@@ -1,0 +1,48 @@
+﻿{
+  "project": "FORGE",
+  "random_state": 42,
+  "target_column": "Machine failure",
+  "positive_class": 1,
+  "models": {
+    "logistic_regression": {
+      "enabled": true,
+      "class_weight": null,
+      "max_iter": 2000,
+      "random_state": 42
+    },
+    "random_forest": {
+      "enabled": true,
+      "class_weight": null,
+      "n_estimators": 200,
+      "max_depth": null,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "n_jobs": -1,
+      "random_state": 42
+    },
+    "xgboost": {
+      "enabled": true,
+      "scale_pos_weight": 1,
+      "random_state": 42
+    }
+  },
+  "evaluation": {
+    "primary_metric": "average_precision",
+    "metrics": [
+      "average_precision",
+      "precision",
+      "recall",
+      "f1",
+      "roc_auc",
+      "confusion_matrix"
+    ],
+    "threshold_default": 0.5,
+    "threshold_selection_split": "validation",
+    "final_evaluation_split": "test"
+  },
+  "imbalance_strategy": {
+    "baseline": "default",
+    "class_weight_comparison": true,
+    "smote": false
+  }
+}

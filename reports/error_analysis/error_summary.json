@@ -1,0 +1,9 @@
+{
+    "evaluation_split": "validation",
+    "threshold": 0.23,
+    "total_records": 1500,
+    "false_negatives": 13,
+    "false_positives": 19,
+    "true_positives": 38,
+    "true_negatives": 1430
+}

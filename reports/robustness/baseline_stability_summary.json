@@ -1,0 +1,13 @@
+{
+    "model": "Random Forest",
+    "split": "validation",
+    "threshold": 0.23,
+    "records": 1500,
+    "actual_failures": 51,
+    "predicted_failures": 57,
+    "baseline_recall": 0.7450980392156863,
+    "mean_probability": 0.03143666666666667,
+    "minimum_probability": 0.0,
+    "maximum_probability": 0.95,
+    "unique_probability_values": 87
+}

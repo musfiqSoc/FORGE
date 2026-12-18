@@ -1,0 +1,31 @@
+FORGE - CATEGORICAL EDA SUMMARY
+==================================================
+
+MACHINE TYPE DISTRIBUTION
+      Machine_Count  Percentage
+Type                           
+H              1003       10.03
+L              6000       60.00
+M              2997       29.97
+
+FAILURE RATE BY TYPE
+      Total_Machines  Failure_Count  Failure_Rate  Normal_Count
+Type                                                           
+H               1003             21         2.094           982
+L               6000            235         3.917          5765
+M               2997             83         2.769          2914
+
+CONTINGENCY TABLE
+      Normal  Failure
+Type                 
+H        982       21
+L       5765      235
+M       2914       83
+
+CHI-SQUARE TEST
+Chi-square: 13.7517
+Degrees of freedom: 2
+P-value: 0.001032
+Cramer's V: 0.0371
+
+Interpretation: Statistical evidence of an association between machine type and failure status at the 5% level.

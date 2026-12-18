@@ -1,0 +1,10 @@
+{
+    "random_state": 42,
+    "test_size": 0.15,
+    "validation_size": 0.15,
+    "train_size": 0.7,
+    "stratify": true,
+    "target_column": "Machine failure",
+    "split_strategy": "70/15/15",
+    "shuffle": true
+}

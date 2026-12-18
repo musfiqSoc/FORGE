@@ -1,0 +1,62 @@
+{
+    "dataset": "UCI AI4I 2020",
+    "reference_split": "train",
+    "reference_records": 7000,
+    "numeric_features": {
+        "Air temperature [K]": {
+            "mean": 300.0044428571428,
+            "std": 1.998617801922935,
+            "min": 295.3,
+            "max": 304.4,
+            "median": 300.1,
+            "missing_count": 0
+        },
+        "Process temperature [K]": {
+            "mean": 310.00678571428574,
+            "std": 1.4857363580091199,
+            "min": 305.7,
+            "max": 313.8,
+            "median": 310.1,
+            "missing_count": 0
+        },
+        "Rotational speed [rpm]": {
+            "mean": 1539.0331428571428,
+            "std": 180.02756309237648,
+            "min": 1168.0,
+            "max": 2886.0,
+            "median": 1502.0,
+            "missing_count": 0
+        },
+        "Torque [Nm]": {
+            "mean": 39.989242857142855,
+            "std": 9.977077871566712,
+            "min": 3.8,
+            "max": 76.6,
+            "median": 40.2,
+            "missing_count": 0
+        },
+        "Tool wear [min]": {
+            "mean": 107.87628571428571,
+            "std": 63.40149712453684,
+            "min": 0.0,
+            "max": 253.0,
+            "median": 107.0,
+            "missing_count": 0
+        }
+    },
+    "categorical_features": {
+        "Type": {
+            "counts": {
+                "L": 4201,
+                "M": 2071,
+                "H": 728
+            },
+            "proportions": {
+                "L": 0.6001428571428571,
+                "M": 0.2958571428571429,
+                "H": 0.104
+            },
+            "missing_count": 0
+        }
+    }
+}

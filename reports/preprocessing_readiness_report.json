@@ -1,0 +1,86 @@
+{
+    "project": "FORGE",
+    "stage": "Preprocessing Readiness",
+    "status": "PASS",
+    "training_records_used_for_fit": 7000,
+    "split_records": {
+        "train": 7000,
+        "validation": 1500,
+        "test": 1500
+    },
+    "target": "Machine failure",
+    "numerical_features": [
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]"
+    ],
+    "categorical_features": [
+        "Type"
+    ],
+    "excluded_features": [
+        "UDI",
+        "Product ID",
+        "TWF",
+        "HDF",
+        "PWF",
+        "OSF",
+        "RNF"
+    ],
+    "preprocessing_configuration": {
+        "numerical_imputer": "median",
+        "categorical_imputer": "most_frequent",
+        "categorical_encoder": "OneHotEncoder",
+        "scaling": "StandardScaler",
+        "scaling_required_for": [
+            "LogisticRegression"
+        ]
+    },
+    "preprocessors": {
+        "logistic_regression": {
+            "input_features": [
+                "Air temperature [K]",
+                "Process temperature [K]",
+                "Rotational speed [rpm]",
+                "Torque [Nm]",
+                "Tool wear [min]",
+                "Type"
+            ],
+            "output_feature_names": [
+                "numeric__Air temperature [K]",
+                "numeric__Process temperature [K]",
+                "numeric__Rotational speed [rpm]",
+                "numeric__Torque [Nm]",
+                "numeric__Tool wear [min]",
+                "categorical__Type_H",
+                "categorical__Type_L",
+                "categorical__Type_M"
+            ],
+            "output_feature_count": 8,
+            "status": "PASS"
+        },
+        "tree_models": {
+            "input_features": [
+                "Air temperature [K]",
+                "Process temperature [K]",
+                "Rotational speed [rpm]",
+                "Torque [Nm]",
+                "Tool wear [min]",
+                "Type"
+            ],
+            "output_feature_names": [
+                "numeric__Air temperature [K]",
+                "numeric__Process temperature [K]",
+                "numeric__Rotational speed [rpm]",
+                "numeric__Torque [Nm]",
+                "numeric__Tool wear [min]",
+                "categorical__Type_H",
+                "categorical__Type_L",
+                "categorical__Type_M"
+            ],
+            "output_feature_count": 8,
+            "status": "PASS"
+        }
+    }
+}

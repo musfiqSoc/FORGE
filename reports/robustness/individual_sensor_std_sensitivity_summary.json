@@ -1,0 +1,26 @@
+{
+    "model": "Random Forest",
+    "split": "validation",
+    "records": 1500,
+    "threshold": 0.23,
+    "baseline_predicted_failures": 57,
+    "baseline_mean_probability": 0.03143666666666667,
+    "method": "Training-standard-deviation-based additive perturbation",
+    "standard_deviation": "Population standard deviation (ddof=0), training split only",
+    "perturbation_levels_sigma": [
+        -1.0,
+        -0.5,
+        -0.25,
+        -0.1,
+        0.1,
+        0.25,
+        0.5,
+        1.0
+    ],
+    "nonnegative_clipping": true,
+    "model_retrained": false,
+    "threshold_changed": false,
+    "test_split_accessed": false,
+    "experiments": 40,
+    "output": "reports\\robustness\\individual_sensor_std_sensitivity.csv"
+}
